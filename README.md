@@ -1,6 +1,6 @@
 ## Hi every body 👋
 
-Hello, my name is Mahdi, and I was born on August 7, 2007.
+My name is Mahdi, and I was born on August 7, 2007.
 I am interested in the fields of computing and programming.
 
 Skills:
