@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi every body 👋
 
-<!--
-**jenabhashmeyti/jenabhashmeyti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, my name is Mahdi, and I was born on August 7, 2007.
+I am interested in the fields of computing and programming.
 
-Here are some ideas to get you started:
+Skills:
+Python ++,
+Git +,
+Front End (html, css, jscript) +
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools:
+VSCode,
+Git,
+Wim,
+Github
+
+Products:
+Password Strength,
+Mini Store,
+PetShelter
+
+How to contact me:
+mahdi30663066@gmail.com
